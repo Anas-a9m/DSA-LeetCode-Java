@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0206-reverse-linked-list](https://github.com/Anas-a9m/DSA-LeetCode-Java/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/Anas-a9m/DSA-LeetCode-Java/tree/master/0231-power-of-two) |
+| [0234-palindrome-linked-list](https://github.com/Anas-a9m/DSA-LeetCode-Java/tree/master/0234-palindrome-linked-list) |
 ## Two Pointers
 |  |
 | ------- |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Anas-a9m/DSA-LeetCode-Java/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/Anas-a9m/DSA-LeetCode-Java/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Anas-a9m/DSA-LeetCode-Java/tree/master/0202-happy-number) |
+| [0234-palindrome-linked-list](https://github.com/Anas-a9m/DSA-LeetCode-Java/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/Anas-a9m/DSA-LeetCode-Java/tree/master/0283-move-zeroes) |
 | [0876-middle-of-the-linked-list](https://github.com/Anas-a9m/DSA-LeetCode-Java/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/Anas-a9m/DSA-LeetCode-Java/tree/master/0977-squares-of-a-sorted-array) |
@@ -192,5 +194,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/Anas-a9m/DSA-LeetCode-Java/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/Anas-a9m/DSA-LeetCode-Java/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Anas-a9m/DSA-LeetCode-Java/tree/master/0876-middle-of-the-linked-list) |
+## Stack
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/Anas-a9m/DSA-LeetCode-Java/tree/master/0234-palindrome-linked-list) |
 <!---LeetCode Topics End-->
